@@ -1,0 +1,58 @@
+Requires Plugin: **spawn**
+
+This plugin allows users to execute UNIX programs on the bot machine.  The output of the programs
+will be redirected either back to the conversation (stdout), or directly to the user (stderr).
+
+To activate spawn commands you must configure it in a global area of `config.json`.  You may optionally optionally change the command settings with a [**per-conversation**]
+  (https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations) 
+  setting, but all the commands *must* appear in the global section first.
+```
+    "spawn": {
+        "home": "/nonstandard/home/directory",
+        "commands":
+            "fortune": {
+                "command": ["/usr/games/fortune"]
+            },
+            "motd": {    <---this is a deliberately unsecure example
+                "command": ["/bin/cat", "/etc/motd", "--"],
+                "allow_args": true
+            },
+            "stock-info": {
+                "command": ["/home/portfolio/stock-info", "--"]
+                "home": "/home/portfolio",
+                "allow_args": true
+        }
+    }
+```
+
+## Security notes:
+
+While some attempt at security has been made, it's neither guaranteed or
+complete.  If you're running the bot as a privlieged user, you get what
+you deserve when you get hacked, and we will all laugh at you when you
+share your sad story.
+
+If `allow_args` has been set to true, any arguments passed in by the user
+are also passed to the program.  *Use this with caution*, and also consider
+ending your commands with '--' to avoid allowing users to masquerade
+arguments as options, should that be an issue for a particular command.
+
+The shell is bypassed, so neither file redirection nor command chaining
+is allowed (e.g. `/bot motd ; rm -rf /` will not work).
+
+However, whenever you use the `allow_args` setting, you are passing un-sanitised
+arguments off to a UNIX command.  The `motd` example above is deliberately broken
+to demonstrate this danger.  The author cleverly added '--' to the example, so the
+user couldn't pass options like `--help` into `/bin/cat`, but cat(1) will print the
+contents of any file on the command line.  If the user were to type
+`/bot motd /etc/passwd`
+
+the command array that would be executed would be:
+
+    ['/bin/cat', '/etc/motd', '--',  '/etc/passwd']
+
+which will, of course, send the contents of both `/etc/motd` and `/etc/passwd` back to
+the user.  You probably don't want that.
+
+Any command created with spawn is, by default, an administrator-only command.
+Tags are supported, so you can allow some users, in some hangouts to execute commands.
