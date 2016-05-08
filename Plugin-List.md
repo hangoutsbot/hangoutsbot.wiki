@@ -71,6 +71,8 @@ These are user-centric plugins.
 * [**slackrtm**](https://github.com/hangoutsbot/hangoutsbot/wiki/SlackRTM-Plugin): Updated Slack sync plugin using their RTM interface - faster, easier to bridge many channels, and better security support
 * [**spotify**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spotify-Plugin): adds music links to a Spotify playlist
 * **starter**: basic set of tools and functionality to get the bot running
+* [**spawn**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spawn-Plugin):
+  run a pre-configured unix command, redirect output back to conversation or DM to user
 * [**subscribe**](https://github.com/hangoutsbot/hangoutsbot/wiki/Subscribe-Plugin):
   receive alerts when specific keywords are said in a chat
 * [**syncrooms**](https://github.com/hangoutsbot/hangoutsbot/wiki/Syncouts-Plugin): relay messages
