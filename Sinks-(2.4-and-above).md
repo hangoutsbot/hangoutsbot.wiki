@@ -32,13 +32,14 @@ There is also some **sink-specific** documentation - as of 2.7, all first-party 
 In `config.json`, you can add the new sink to the `jsonrpc` key:
 
 ```json
-"jsonrpc":
+"jsonrpc": [
     {
       "certfile": "/root/server.pem",
       "module": "sinks.generic.AsyncMessagePoster",
       "name": "127.0.0.1",
       "port": 9002
     }
+]
 ```
 
 * The path to a valid `.pem` file for SSL/TLS must be provided in `certfile`. **This is mandatory** as the sink will refuse to start without SSL/TLS. A [self-signed certificate](PEM-File-Generation) will work.
