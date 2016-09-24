@@ -9,7 +9,7 @@ To activate spawn commands you must configure it in a global area of `config.jso
 ```
     "spawn": {
         "home": "/nonstandard/home/directory",
-        "commands":
+        "commands": {
             "fortune": {
                 "command": ["/usr/games/fortune"]
             },
@@ -21,6 +21,7 @@ To activate spawn commands you must configure it in a global area of `config.jso
                 "command": ["/home/portfolio/stock-info", "--"]
                 "home": "/home/portfolio",
                 "allow_args": true
+            }
         }
     }
 ```
