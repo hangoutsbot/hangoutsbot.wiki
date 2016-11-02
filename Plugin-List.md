@@ -11,6 +11,8 @@ These are user-centric plugins.
 * [**autoreply**](https://github.com/hangoutsbot/hangoutsbot/wiki/Autoreply-Plugin):
   bot will automatically reply to some keyword it sees in chats
 * **botaliases**: allows custom aliases for bot (e.g. `/bot`, `!bot`, `!xyz`, etc)
+* [**botaddnotify**](https://github.com/hangoutsbot/hangoutsbot/wiki/botaddnotify-plugin): 
+  if the bot added to a HO conversation the bot sends a message to the bot admins in 1:1 message.
 * [**botalive**](https://github.com/hangoutsbot/hangoutsbot/wiki/Botalive-Plugin): 
   advances the bot's last read status (watermark) every 15 minutes for global admins
   1-to-1s, and groups every 3 hours - so that you know the bot is working
