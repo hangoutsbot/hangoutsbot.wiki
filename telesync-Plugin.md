@@ -31,6 +31,20 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
 ## 2. Advanced
 * Set `"do_not_keep_photos"` to `false` in config.json if you want to keep synced photos on server (where bot runs) after sync completed. you can find saved photos on `plugins/telesync/telesync_photos` folder
 
+### 1. Sync Sticker from Telegram to Hangouts ([PR #652](https://github.com/hangoutsbot/hangoutsbot/pull/652))
+* Set `"enable_sticker_sync"` to `true` in config, default ist `false` if not set. Sticker will be synced as Photo. On Android default background in Hangouts seems to be black, so transparent parts will be plack.
+
+### 2. Sync for g+ profile name ([PR #653](https://github.com/hangoutsbot/hangoutsbot/pull/653))
+Users can connect their g+ and Telegram profoile, so in Hangouts g+ profile name can be used
+* User has to use /syncprofile in a privat chat with the Telegram bot to initialise the sync. The bot will answer with a command like `/bot syncprofile <random number>`
+* User has to post this in a private HO with the corresponding bot
+* To disable the sync User has to use /unsyncprofile in private chat with the Telegram bot
+
+### 3. Sync of reply_to_message ([PR #655](https://github.com/hangoutsbot/hangoutsbot/pull/655))
+Syncs the first 30 characters of the initial message a user replied to in Telegram
+* Set `"sync_reply_to"` to `true` to enable it.
+* Aditionally set `"bot_name"` to the Telegrams pre name, so the bot name is stripped from the initial message if it was synced from Hangouts.
+
 # Commands
 
 ## 1. Admin Commands
@@ -60,3 +74,5 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
 * ```/tldr``` Uses HangoutsBot's TLDR plugin, so TLDR plugin must me loaded to use this command. Also keeps synced groups tldr's synced. For more detailed info about how to use this command please see [TLDR Plugin](https://github.com/hangoutsbot/hangoutsbot/wiki/TLDR-Plugin)
 
 * ```/whoami``` Gives user's telegram id. Only usable in a private chat with Telegram Bot.
+
+* ```/syncprofile``` Initializes sync for g+ and Telegram profile (see [PR #653](https://github.com/hangoutsbot/hangoutsbot/pull/653))
