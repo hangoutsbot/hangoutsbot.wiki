@@ -13,10 +13,6 @@ To activate spawn commands you must configure it in a global area of `config.jso
             "fortune": {
                 "command": ["/usr/games/fortune"]
             },
-            "motd": {    <---this is a deliberately unsecure example
-                "command": ["/bin/cat", "/etc/motd", "--"],
-                "allow_args": true
-            },
             "stock-info": {
                 "command": ["/home/portfolio/stock-info", "--"]
                 "home": "/home/portfolio",
