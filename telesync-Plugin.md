@@ -16,7 +16,8 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
 "telesync" : {"api_key": "PUT_YOUR_TELEGRAM_API_KEY_HERE",
               "enabled": true,
               "admins": [],
-              "do_not_keep_photos": true}
+              "do_not_keep_photos": true,
+              "enable_sticker_sync": false}
 ```
 * Rest of the instructions will explain what should you do to setup your telesync plugin.
 
@@ -31,8 +32,8 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
 ## 2. Advanced
 * Set `"do_not_keep_photos"` to `false` in config.json if you want to keep synced photos on server (where bot runs) after sync completed. you can find saved photos on `plugins/telesync/telesync_photos` folder
 
-### 1. Sync Sticker from Telegram to Hangouts ([PR #652](https://github.com/hangoutsbot/hangoutsbot/pull/652))
-* Set `"enable_sticker_sync"` to `true` in config, default ist `false` if not set. Sticker will be synced as Photo. On Android default background in Hangouts seems to be black, so transparent parts will be plack.
+### 1. Sync Sticker from Telegram to Hangouts
+* Set `"enable_sticker_sync"` to `true` in config, default is `false` if not set. Sticker will be synced as Photo. On Android default background in Hangouts seems to be black, so transparent parts will be black.
 
 ### 2. Sync for g+ profile name ([PR #653](https://github.com/hangoutsbot/hangoutsbot/pull/653))
 Users can connect their g+ and Telegram profoile, so in Hangouts g+ profile name can be used
