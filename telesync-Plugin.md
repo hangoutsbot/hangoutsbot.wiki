@@ -67,6 +67,8 @@ Syncs the first 30 characters of the initial message a user replied to in Telegr
 
 * ```/removeadmin <Telegram User ID>``` Removes given Telegram user from Telegram Bot admins list
 
+* ```/getme``` Shows Telegram bot's user id, name and username.
+
 ## 2. User Commands
 
 #### 1.a. Telegram Bot Commands
