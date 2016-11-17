@@ -32,7 +32,7 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
 ## 2. Advanced
 * Set `"do_not_keep_photos"` to `false` in config.json if you want to keep synced photos on server (where bot runs) after sync completed. you can find saved photos on `plugins/telesync/telesync_photos` folder
 
-* Set `"enable_sticker_sync"` to `true` in config, default is `false` if not set. Sticker will be synced as Photo. On Android default background in Hangouts seems to be black, so transparent parts will be black. ([PR #655](https://github.com/hangoutsbot/hangoutsbot/pull/652))
+* Set `"enable_sticker_sync"` to `true` in config, default is `false` if not set. Sticker will be synced as Photo. On Android default background in Hangouts seems to be black, so transparent parts will be black. ([PR #652](https://github.com/hangoutsbot/hangoutsbot/pull/652))
 
 ### 2.a. Sync for G+ profile name
 Users can connect their G+ and Telegram profile, so in Hangouts G+ profile name can be used
@@ -40,7 +40,7 @@ Users can connect their G+ and Telegram profile, so in Hangouts G+ profile name 
 * User should give the command provided by Telegram bot to related Hangouts bot in a private chat
 * To disable the sync User should give `/unsyncprofile` command in private chat with the Telegram bot
 
-### 2.b. Sync of reply_to_message (waiting for merge [PR #655](https://github.com/hangoutsbot/hangoutsbot/pull/655))
+### 2.b. Sync of reply_to_message (waiting for merge [PR #657](https://github.com/hangoutsbot/hangoutsbot/pull/657))
 Syncs the first 30 characters of the initial message a user replied to in Telegram
 * Set `"sync_reply_to"` to `true` to enable it.
 * Aditionally set `"bot_name"` to the Telegrams pre name, so the bot name is stripped from the initial message if it was synced from Hangouts.
