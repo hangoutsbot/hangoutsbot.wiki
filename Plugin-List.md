@@ -71,10 +71,10 @@ These are user-centric plugins.
   translate any sentence with Google Translate integration
 * [**slack**](https://github.com/hangoutsbot/hangoutsbot/wiki/Slack-Plugin): Webhook based legacy plugin, sync hangouts messages with slack messages (including Syncouts)
 * [**slackrtm**](https://github.com/hangoutsbot/hangoutsbot/wiki/SlackRTM-Plugin): Updated Slack sync plugin using their RTM interface - faster, easier to bridge many channels, and better security support
-* [**spotify**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spotify-Plugin): adds music links to a Spotify playlist
-* **starter**: basic set of tools and functionality to get the bot running
 * [**spawn**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spawn-Plugin):
   run a pre-configured unix command, redirect output back to conversation or DM to user
+* [**spotify**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spotify-Plugin): adds music links to a Spotify playlist
+* **starter**: basic set of tools and functionality to get the bot running
 * [**subscribe**](https://github.com/hangoutsbot/hangoutsbot/wiki/Subscribe-Plugin):
   receive alerts when specific keywords are said in a chat
 * [**syncrooms**](https://github.com/hangoutsbot/hangoutsbot/wiki/Syncouts-Plugin): relay messages
@@ -86,13 +86,14 @@ These are user-centric plugins.
       (https://github.com/hangoutsbot/hangoutsbot/wiki/Syncouts-Plugin#automatic-translation-in-syncout-rooms): 
     automatic translation of chats between conversation groups
 * [**telesync**](https://github.com/hangoutsbot/hangoutsbot/wiki/telesync-Plugin): Syncronize Telegram and Hangouts groups
+* [**twitter**]: description missing
 * [**tldr**](https://github.com/hangoutsbot/hangoutsbot/wiki/TLDR-Plugin): store a message (a "TLDR") for later retrieval
 * **urbandict**: get definitions from the creative users at http://www.urbandictionary.com 
   with `/bot urbandict <term>`
 * [**webbridge_hubot**](https://github.com/hangoutsbot/hangoutsbot/wiki/Hubot-Integration):
   An updated plugin that allows integration with [HUBOT](https://hubot.github.com/)
 * **wolframalpha**: Query [WolframAlpha](http://www.wolframalpha.com/) using `/bot ask <term>`. Be sure to grab an API key from the [website](http://products.wolframalpha.com/api/)
-
+* **xkcd**: show comic from an XKCD link... http://www.xkcd.com/<number>
 # Example Plugins
 
 These plugins are suitable references for beginning plugin developers.
