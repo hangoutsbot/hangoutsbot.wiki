@@ -1,5 +1,3 @@
-# Twitter plugin
-
 This plugin listens for  messages containing _only_ a link to a Tweet and pulls the text and any attached images from it, and then posts it to the Hangout.
 
 ## Setup
