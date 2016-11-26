@@ -3,13 +3,13 @@ Allows users to query Foursquare for venues
 ## Setup
 
 1. Create a project at [https://foursquare.com/oauth](https://foursquare.com/oauth)
-2. Give your bot your Foursquare API key and secret using `/bot foursquareid` and `/bot foursquaresecret`, respectively
+2. Give your bot your Foursquare Client ID and secret using `/bot foursquareid` and `/bot foursquaresecret`, respectively
 
 ## Commands
 ### Admin-only
 
-* `foursquareid` - set the bot's Foursquare API key
-* `foursquaresecret` - set the bot's Foursquare client secret
+* `foursquareid` - set the bot's Foursquare Client ID
+* `foursquaresecret` - set the bot's Foursquare Client secret
 
 ### User commands
 
