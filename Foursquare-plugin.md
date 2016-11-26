@@ -8,8 +8,8 @@ Allows users to query Foursquare for venues
 ## Commands
 ### Admin-only
 
-* `foursquareid`
-* `foursquaresecret`
+* `foursquareid` - set the bot's Foursquare API key
+* `foursquaresecret` - set the bot's Foursquare client secret
 
 ### User commands
 
