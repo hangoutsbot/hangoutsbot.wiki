@@ -31,7 +31,7 @@ which it is called:
 - `HANGOUT_USER_CHATID` - the Google Hangouts chat ID for the user (and any 1:1 conversation with the user)
 - `HANGOUT_USER_FULLNAME` - the full name of the user who called the command
 - `HANGOUT_CONV_ID` - the Google Hangouts chat ID for the conversation the user was in where the command was issued.
-- `HANGOUT_CONV_TAGS` - a comma-separated list of tags associated with this command (good for access control)
+- `HANGOUT_CONV_TAGS` - a comma-separated list of tags associated with this command [good for access control](https://github.com/hangoutsbot/hangoutsbot/wiki/Access-Control-with-Tags).
 
 ## Security notes:
 
