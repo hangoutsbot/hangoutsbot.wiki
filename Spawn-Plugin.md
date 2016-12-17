@@ -33,6 +33,16 @@ which it is called:
 - `HANGOUT_CONV_ID` - the Google Hangouts chat ID for the conversation the user was in where the command was issued.
 - `HANGOUT_CONV_TAGS` - a comma-separated list of tags associated with this command [good for access control](https://github.com/hangoutsbot/hangoutsbot/wiki/Access-Control-with-Tags).
 
+## Tags and Invoking Commands
+
+All commands created with spawn are, by default, administrator-only commands.  Tags are supported,
+so you can allow some users, in some hangouts to execute commands, or you can, using the `user_command`
+dictionary in `config.json` change the privilege of the command.
+
+Each command, when registered is tagged with `spawn-`_commandname_.  If one wanted all users of a conversation
+to be able to run the `fortune` command, one could simply go to that conversation and type: `/bot 
+issue the command `/bot tagset convuser here:spawn-fortune` which would enable anyone to issue `/bot fortune` in that hangout.
+
 ## Security notes:
 
 While some attempt at security has been made, it's neither guaranteed or
@@ -53,14 +63,9 @@ arguments off to a UNIX command.  The `motd` example above is deliberately broke
 to demonstrate this danger.  The author cleverly added '--' to the example, so the
 user couldn't pass options like `--help` into `/bin/cat`, but cat(1) will print the
 contents of any file on the command line.  If the user were to type
-`/bot motd /etc/passwd`
-
-the command array that would be executed would be:
+`/bot motd /etc/passwd`, the command array that would be executed would be:
 
     ['/bin/cat', '/etc/motd', '--',  '/etc/passwd']
 
 which will, of course, send the contents of both `/etc/motd` and `/etc/passwd` back to
-the user.  You probably don't want that.
-
-Any command created with spawn is, by default, an administrator-only command.
-Tags are supported, so you can allow some users, in some hangouts to execute commands.
+the user.  **You probably don't want that.**
