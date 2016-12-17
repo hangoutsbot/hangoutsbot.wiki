@@ -22,6 +22,17 @@ To activate spawn commands you must configure it in a global area of `config.jso
     }
 ```
 
+## Environment
+
+In addition to calling the program, the following environment variables are
+set, which allows the calling program more visibility into the context by
+which it is called:
+
+- `HANGOUT_USER_CHATID` - the Google Hangouts chat ID for the user (and any 1:1 conversation with the user)
+- `HANGOUT_USER_FULLNAME` - the full name of the user who called the command
+- `HANGOUT_CONV_ID` - the Google Hangouts chat ID for the conversation the user was in where the command was issued.
+- `HANGOUT_CONV_TAGS` - a comma-separated list of tags associated with this command (good for access control)
+
 ## Security notes:
 
 While some attempt at security has been made, it's neither guaranteed or
