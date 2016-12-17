@@ -2,7 +2,7 @@ The current framework version is **2.7**, please read the [Framework Overview](F
 
 The bot supports three kinds of "extensions": spawns, plugins and sinks:
 
-* [**spawns**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spawn-Authoring) extend bot functionality by allowing it to execute standalone programs that feed their data back into the hangout.  This is the easiest and best way to implement portable "simple" plugins that do not require access to the bot internals.  Please use the Spawn interface unless you need the more advanced functionality in the plugin interface.
+* [**spawn**](https://github.com/hangoutsbot/hangoutsbot/wiki/Spawn-Plugin) is an easy way extend bot functionality by allowing it to execute standalone programs that feed their data back into the hangout or into a private 1:1 conversation with the user.  This is the easiest and best way to implement portable "simple" plugins that do not require access to the bot internals, and allows authors to develop completely independent extensions to hangoutsbot.  Use the Spawn interface unless you need the more advanced functionality in the plugin interface.
 
 * [**plugins**](https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-Authoring) extend bot functionality and is one of the two recommended ways to develop portable code that can be easily shared with other developers
   * **Article:** **[ ver >= 2.7 ]** [Access Control with Tags](Access-Control-with-Tags)
