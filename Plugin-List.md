@@ -94,6 +94,7 @@ These are user-centric plugins.
   An updated plugin that allows integration with [HUBOT](https://hubot.github.com/)
 * **wolframalpha**: Query [WolframAlpha](http://www.wolframalpha.com/) using `/bot ask <term>`. Be sure to grab an API key from the [website](http://products.wolframalpha.com/api/)
 * **xkcd**: show comic from an XKCD link... http://www.xkcd.com/<number>
+
 # Example Plugins
 
 These plugins are suitable references for beginning plugin developers.
