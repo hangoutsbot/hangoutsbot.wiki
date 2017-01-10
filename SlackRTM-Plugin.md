@@ -57,6 +57,8 @@ Since SlackRTM uses a _user_ (bot or real) to perform bridge operations, all com
 * `@hobot disconnect <hangoutid>` stops syncing messages from current channel/group to specified Hangout (only available for admins)
 * `@hobot setsyncjoinmsgs <hangoutid> [true|false]` enable/disable messages about joins/leaves/adds/invites/kicks in synced Hangout/channel, default is enabled (only available for admins)
 * `@hobot sethotag <hangoutid> [HOTAG|none]` set the tag, that is displayed in Slack for messages from that Hangout (behind the user's name), default is the hangout title when sync was set up, use "none" if you want to disable tag display  (only available for admins)
+* `@hobot setslacktag <hangoutid> [SLACKTAG|none]` set the tag, that is displayed in Hangouts for messages from that channel (behind the user's name), default is the Slack team name, use "none" if you want to disable tag display (only available for admins)
+* `@hobot showslackrealnames <hangoutid> [true|false]` enable/disable Slack real names in synced hangout, default is disabled (only available for admins)
 * `@hobot setimageupload <hangoutid> [true|false]` enable/disable upload of shared images in synced Hangout, default is enabled (only available for admins)
 
 ### Hangouts
