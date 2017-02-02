@@ -18,6 +18,8 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
               "admins": [],
               "do_not_keep_photos": true,
               "enable_sticker_sync": false,
+              "sync_chat_titles": true,
+              "sync_join_messages": true,
               "sync_reply_to": true
 }
 ```
