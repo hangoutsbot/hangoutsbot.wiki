@@ -17,7 +17,9 @@ This plugin can sync 1 Telegram group with 1 Hangouts group.
               "enabled": true,
               "admins": [],
               "do_not_keep_photos": true,
-              "enable_sticker_sync": false}
+              "enable_sticker_sync": false,
+              "sync_reply_to": true
+}
 ```
 * Rest of the instructions will explain what should you do to setup your telesync plugin.
 
@@ -40,7 +42,7 @@ Users can connect their G+ and Telegram profile, so in Hangouts G+ profile name 
 * User should give the command provided by Telegram bot to related Hangouts bot in a private chat
 * To disable the sync User should give `/unsyncprofile` command in private chat with the Telegram bot
 
-### 2.b. Sync of reply_to_message (waiting for merge [PR #657](https://github.com/hangoutsbot/hangoutsbot/pull/657))
+### 2.b. Sync of reply_to_message 
 Syncs the first 30 characters of the initial message a user replied to in Telegram
 * Set `"sync_reply_to"` to `true` to enable it.
 * Aditionally set `"bot_name"` to the Telegrams pre name, so the bot name is stripped from the initial message if it was synced from Hangouts.
