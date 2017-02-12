@@ -37,6 +37,7 @@
   * **channel**: The #channel that you want to sync to hangouts. Only public channels will work
   * **synced_conversations**: The conv_id of the conversation(s) that you want synced. If you supply more than one, be sure that the list of conversations are all synced together using the **syncrooms** plugin.
   * _optional_ **link_names**: Make the Slackbot find and link all `#channel` and `@username` mentions from hangouts messages - this setting defaults to `true` if not set
+  * **otr_privacy**: If enabled and OTR mode is enabled Slack won't receive OTR Messages (keeping conversations confidential/private) 
   * **multi_hooks**: Will sync multiple channels to hangouts, only if the channels and synced_conversations are of the same length.
 
 * Navigate to your Slack team and implement an [Outgoing Webhook](https://api.slack.com/outgoing-webhooks). Set up the Webhook according to the Slack instructions, with the URL pointing to:
