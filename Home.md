@@ -1,4 +1,7 @@
-What this wiki is for:
+#### Note About Hangout API Depreciation
+Google recently announced depreciation of Hangouts API. This does not affect hangoutsbot in any way. What they are deprecating is the video hangouts interactions (games, overlays).
+
+#### What this wiki is for:
 * [Plugin List]
   (https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-List)
 * [Developer Documentation]
