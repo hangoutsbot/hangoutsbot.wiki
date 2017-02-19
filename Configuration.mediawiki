@@ -36,15 +36,7 @@ After the initial configuration is completed, it is also possible for admins to 
 "auto_alias_one_to_one": false
 ```
 
-This option when enabled will allow the bot to respond to commands on any 1 to 1 conversation without requiring the /bot prefix at the beginning of a command. This option requires the silentmode option be set to true.
-
-=== auto_alias_group ===
-
-```json
-"auto_alias_group": false
-```
-
-This option when enabled will allow the bot to respond to commands on any group conversation without requiring the /bot prefix at the beginning of a command. This option requires the silentmode option be set to true.
+This option when enabled will allow the bot to respond to commands on any 1 to 1 conversation without requiring the /bot prefix at the beginning of a command.
 
 === autoreplies_enabled ===
 
