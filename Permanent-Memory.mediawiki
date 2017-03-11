@@ -96,8 +96,8 @@ for convid, convdata in bot.conversations.get("text:something").items():
 bot.conversations.get("(text:bot)and(tag:test-tag)")
 # returns conversations with "bot" in title AND tagged "test-tag"
 
-bot.conversations.get("(text:bot)or(chat_id:111111)")<br />
-# returns conversations with "bot" in title OR has user 111111
+bot.conversations.get("(text:bot)or(chat_id:111111111111)")
+# returns conversations with "bot" in title OR has user 111111111111
 ```
 
 === conversation titles ===
