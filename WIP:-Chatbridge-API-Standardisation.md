@@ -1,5 +1,6 @@
 it is hoped that any model would allow:
-* an arbitrary number of chat bridge plugins working together without having to be cognisant of each other
+* chat bridge plugins do not have to be cognisant of each other to inter-operate
+* "super-group" hangout won't be necessary e.g instead of [slack, telegram, ho2] <-> ho1, slack <-> ho1 <-> ho2 <-> telegram will work as well (abitrary chaining)
 * bot commands - especially outputs - to traverse bridges
 * a unified api that simplifies all future bridges
 
