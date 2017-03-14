@@ -1,5 +1,7 @@
 # broadcast-relay model
 
+WIP: https://github.com/hangoutsbot/hangoutsbot/tree/framework/context
+
 this involves using a sending and messages handler with the following plugin patterns:
 
 ```
