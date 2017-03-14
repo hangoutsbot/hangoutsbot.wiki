@@ -12,6 +12,8 @@ the model involves 3 patterns:
 * messages handler , for general relay, mostly for user-raised messages
 * external listener, for incoming messages
 
+sections that require custom code are marked in ALL_CAPS or ### COMMENTED
+
 ```
 def _initialise(bot):
     plugins.register_handler(_broadcast, type="sending")
