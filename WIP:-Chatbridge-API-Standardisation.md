@@ -1,8 +1,16 @@
+it is hoped that any model would allow:
+* an arbitrary number of chat bridge plugins working together without having to be cognisant of each other
+* bot commands - especially outputs - to traverse bridges
+* a unified api that simplifies all future bridges
+
 # broadcast-relay model
 
 WIP: https://github.com/hangoutsbot/hangoutsbot/tree/framework/context
 
-this involves using a sending and messages handler with the following plugin patterns:
+the model involves 3 patterns:
+* sending handler, for general relay, mostly for non-plugin source messages
+* messages handler , for general relay, mostly for user-raised messages
+* external listener, for incoming messages
 
 ```
 def _initialise(bot):
