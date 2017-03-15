@@ -15,6 +15,8 @@ the model involves 3 patterns:
 
 sections that require custom code are marked in ALL_CAPS or ### COMMENTED
 
+**NOTE: THIS CODE IS OUTDATED, THE CONTROL CODE THAT FLAGS MESSAGES HAVE BEEN MOVED TO THE [WEBBRIDGE](https://github.com/hangoutsbot/hangoutsbot/blob/framework/context/hangupsbot/webbridge/__init__.py)**
+
 ```
 def _initialise(bot):
     plugins.register_handler(_broadcast, type="sending")
