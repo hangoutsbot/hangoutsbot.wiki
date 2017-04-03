@@ -3,7 +3,7 @@ Requires plugin: **telesync**
 This plugin implements the synchronisation/relay of messages between hangouts and telegram. A single telegram 
 chat can be synced with another hangouts chat. You can have as many syncs as you like. 
 
-**`[ver>=3.0.0]`** Plugin is **chatbridge-aware**, and plays well with other chatbridge-aware plugins in multi-platform chat relay setups.
+**`[ver>=3.0.0]`** This plugin is **chatbridge-aware**, and plays well with other chatbridge-aware plugins in multi-platform chat relay setups.
 
 # Configuration
 
