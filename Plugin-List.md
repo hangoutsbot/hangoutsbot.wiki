@@ -45,6 +45,9 @@ These are user-centric plugins.
 * **humor_hangoutcalls**:
   detects video/voice calls and displays an amusing message after the call ends -
   also useful as working example for video/voice call handling
+* **image**:
+  implements shared image validation and upload functions for other plugins -
+  should be loaded when other plugins that rely on images are used, and/or you're developing image-based plugins
 * **image_links**:
   detects user-posted image links and attaches the image 
   (works with [imgur](https://imgur.com) links too!)
