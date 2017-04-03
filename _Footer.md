@@ -9,5 +9,5 @@
 |
 [In-built Functionality](Functions-for-Plugin-and-Bot-Developers)
 |
-[Configuration] (Configuration) 
+[Configuration](Configuration) 
 ]
