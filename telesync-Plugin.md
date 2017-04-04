@@ -79,14 +79,16 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
 
 Users can connect their G+ user (**`[ver>=3.0.0]`**: Google Hangouts user) and telegram profile. 
 
-**`[ver>=3.0.0]`** This feature allows consistent identification of a telegram user across telegram, hangouts and 
-any other chatbridge-based relay plugins. It will also enable "command-bridging", linked users will be able to execute
-hangoutsbot commands from a telegram chat with their own linked hangouts user identity and privileges.
-
 1. A user should issue a `/syncprofile` command in a private chat with the Telegram Bot to initialise the sync. 
    The bot will answer with a command in the following format `/bot syncprofile <random number>`
 2. The user should then issue the command provided to its hangoutsbot counterpart in a private one-on-one chat
 3. The user may unlink profiles by giving the `/unsyncprofile` in a private chat with the Telegram Bot
+
+**`[ver>=3.0.0]`** This feature allows consistent identification of a telegram user across telegram, hangouts and 
+any other chatbridge-based relay plugins. It will also enable "command-bridging", linked users will be able to execute
+hangoutsbot commands from a telegram chat with their own linked hangouts user identity and privileges.
+
+### Nicknames and full names
 
 **`[ver>=3.0.0]`** Nicknames that have been set by hangoutsbot users with `/setnickname` in the 
 [mentions plugin](https://github.com/hangoutsbot/hangoutsbot/wiki/Mentions-Plugin) will be prioritised over full
