@@ -58,11 +58,13 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
   after a sync has completed. Saved photos are stored in the `plugins/telesync/telesync_photos` folder
   * **`[ver>=3.0.0]`** Synced photos are no longer stored locally, making this config key obsolete.
 * Set `"enable_sticker_sync"` to `true` in config, default is `false` if not set. Sticker are synced similarly to photos.
-  On Android clients, the default background in Hangouts seems to be black, so transparent parts will be black
-  (re: [PR #652](https://github.com/hangoutsbot/hangoutsbot/pull/652))
+  On Android clients, the default background in Hangouts seems to be black, so transparent parts will be black.
   * **`[ver>=3.0.0]`** All telegram stickers have associated emojis and will always be synced, regardless of whether 
     `enable_sticker_sync` is configured or not. `enable_sticker_sync` only determines whether the actual sticker 
     image will be relayed (`"enable_sticker_sync": true`) or just the emoji (`"enable_sticker_sync": false`)
+  * **`[ver>=3.0.0]`** The black sticker background issue can be resolved by installing the `webp` and `imagemagick`
+    packages on your operating system. The `image` plugin will automatically handle the conversion from webp to png
+    provided that these packages are installed properly. 
 * **`[ver>=3.0.0]`** GIF support has been enabled:
   * Static GIF files will be relayed correctly
   * For animated GIF files ([which are converted by Telegram into mp4](https://telegram.org/blog/gif-revolution)):
