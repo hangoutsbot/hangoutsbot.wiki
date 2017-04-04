@@ -1,4 +1,4 @@
-Requires plugin: 
+Requires plugins: 
 * **telesync**
 * **`[ver>=3.0.0]`** **image**
 
