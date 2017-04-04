@@ -37,24 +37,26 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
     "convert-with-gifscom": true
   }
   ```
-* Set `"api_key"` to Telegram Bot API key- please see [Telegram Bot Guide](https://core.telegram.org/bots) to 
-  learn how to get your Telegram Bot API key).
-  * Add at least 1 Telegram bot admin in order to use syncs properly (non-admin users can't create syncs).
-    To do this, ensure at least one Telegram user id to is added to the `admins` key. Example:
-    ```
-    admins: [ "123456789", "987654321" ]
-    ```
-  * Add or remove more than one admins by editing `config.json` manually or using the `/addadmin` and `/removeadmin`     
-    commands in a private message with the bot on the Telegram side. 
-* Disable privacy mode for Telegram Bot, otherwise messages cannot be read from Telegram groups, making syncs 
-  useless - for more information, please see [Telegram Bot Guide](https://core.telegram.org/bots)
+* Set `"api_key"` to Telegram Bot API key- please see the [Telegram Bot Guide](https://core.telegram.org/bots) to 
+  learn how to get your Telegram Bot API key.
+* Add at least 1 telesync admin in order to use syncs properly (non-admin users can't create syncs).
+  To do this, ensure at least one telegram user id to is added to the `admins` key. Example:
+  ```
+  admins: [ "123456789", "987654321" ]
+  ```
+  Add or remove more than one admins by editing `config.json` manually or using the `/addadmin` and `/removeadmin`
+  commands in a private message with the bot on the telegram side (preferably in a private chat). 
+* Disable privacy mode for Telegram Bot, otherwise messages cannot be read from telegram groups, making syncs 
+  useless - for more information, please see the [Telegram Bot Guide](https://core.telegram.org/bots)
 
 ## Syncing Photos and Stickers
 
 * Set `"do_not_keep_photos"` to `false` in config.json if you want to keep synced photos on server (where the bot runs)
-  after sync completed. you can find saved photos on `plugins/telesync/telesync_photos` folder
+  after a sync has completed. Saved photos are stored in the `plugins/telesync/telesync_photos` folder
   * **`[ver>=3.0.0]`** Synced photos are no longer stored locally, making this config key obsolete.
-* Set `"enable_sticker_sync"` to `true` in config, default is `false` if not set. Sticker will be synced as Photo. On Android default background in Hangouts seems to be black, so transparent parts will be black. ([PR #652](https://github.com/hangoutsbot/hangoutsbot/pull/652))
+* Set `"enable_sticker_sync"` to `true` in config, default is `false` if not set. Sticker are synced similarly to photos.
+  On Android clients, the default background in Hangouts seems to be black, so transparent parts will be black
+  (re: [PR #652](https://github.com/hangoutsbot/hangoutsbot/pull/652))
   * **`[ver>=3.0.0]`** All telegram stickers have associated emojis and will always be synced, regardless of whether 
     `enable_sticker_sync` is configured or not. `enable_sticker_sync` only determines whether the actual sticker 
     image will be relayed (`"enable_sticker_sync": true`) or just the emoji (`"enable_sticker_sync": false`)
@@ -67,7 +69,8 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
       ```
       "convert-with-gifscom": true
       ```
-      You can also register an account with https://gifs.com and substitute `true` with your API key.
+      You can also register an account with https://gifs.com and substitute `true` with your API key if want to track
+      and store converted GIFs.
 
 ## Profile Sync
 
