@@ -1,4 +1,6 @@
-Requires plugin: **telesync**
+Requires plugin: 
+* **telesync**
+* **`[ver>=3.0.0]`** **image**
 
 This plugin implements the synchronisation/relay of messages between hangouts and telegram. A single telegram 
 chat can be synced with another hangouts chat. You can have as many syncs as you like. 
@@ -69,8 +71,8 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
       ```
       "convert-with-gifscom": true
       ```
-      You can also register an account with https://gifs.com and substitute `true` with your API key if want to track
-      and store converted GIFs.
+      You can also register an account with https://gifs.com and substitute `true` with your API key if want to store
+      and track converted GIFs on the service.
 
 ## Profile Sync
 
