@@ -139,10 +139,9 @@ bot.conversations.get("(text:bot)or(chat_id:111111111111)")
 * tries hangups-based <code>bot._user_list</code> first and will re-construct the <code>hangups.user.User</code> object from permanent conversation memory if not found. if the user still cannot be found, will return a user with name "unknown user"
 * the user object will '''always''' have the following values set properly: <code>id_.chat_id</code>, <code>id_.gaia_id</code>, <code>full_name</code>, <code>is_self</code>
 * depending on the source the user object may also have the following fields set correctly: <code>emails</code>, <code>photo url</code>, <code>first_name</code>
-* '''<code>[ver>=3.0.0]</code>''' the returned object will '''always''' have the attribute <code>definitionsource</code>,
-which will contain a value indicating source of the user information:
-** (string) <code>hangups<code> - derived directly from the hangups internal user list
-** (string) <code>permamem<code> - derived from stored user information in permanent memory
+* '''<code>[ver>=3.0.0]</code>''' the returned object will '''always''' have the attribute <code>definitionsource</code>, which will contain a value indicating source of the user information:
+** (string) <code>hangups</code> - derived directly from the hangups internal user list
+** (string) <code>permamem</code> - derived from stored user information in permanent memory
 ** (boolean) <code>False</code> - no user found in hangups internal user list or permanent memory
 
 === retrieve most-complete conversation record ===
