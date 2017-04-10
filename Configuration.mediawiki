@@ -30,14 +30,6 @@ It can also be configured manually, by editing the file and adding chat ids to t
 
 After the initial configuration is completed, it is also possible for admins to modify this key using the <code>/bot config</code> command in the '''[[Default-Commands-Plugin|default plugin]]'''
 
-=== auto_alias_one_to_one ===
-
-```json
-"auto_alias_one_to_one": false
-```
-
-This option when enabled will allow the bot to respond to commands on any 1 to 1 conversation without requiring the /bot prefix at the beginning of a command.
-
 === autoreplies_enabled ===
 
 ```json
