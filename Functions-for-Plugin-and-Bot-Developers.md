@@ -1,16 +1,12 @@
 A reference to the `bot` object is provided to plugins, commands and handlers. The pages linked
   provide documentation for all functionality associated with the object:
 
-* [basic message sending]
-  (Message-Sending)
-* [conversation and user metadata storage and retrieval with permanent memory]
-  (Permanent-Memory)
-* [bot memory retrieval and manipulation in `memory.json`]
-  (Accessing-and-Writing-memory.json)
-* [bot configuration retrieval and manipulation in `config.json`]
-  (Accessing-and-Writing-config.json)
-* [tagging users and conversations]
-  (Users-and-Conversations-Tagging)
+* [basic message sending](Message-Sending)
+* [conversation and user metadata storage and retrieval with permanent memory](Permanent-Memory)
+* [bot memory retrieval and manipulation in `memory.json`](Accessing-and-Writing-memory.json)
+* [bot configuration retrieval and manipulation in `config.json`](Accessing-and-Writing-config.json)
+* [image uploads and related shared functionality via the `image` plugin](image-plugin)
+* [tagging users and conversations](Users-and-Conversations-Tagging)
 
 And this... (which doesn't fit anywhere else)
 
