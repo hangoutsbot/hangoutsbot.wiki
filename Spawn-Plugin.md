@@ -3,8 +3,7 @@ Requires Plugin: **spawn**
 This plugin allows users to execute UNIX programs on the bot machine.  The output of the programs
 will be redirected either back to the conversation (stdout), or directly to the user (stderr).
 
-To activate spawn commands you must configure it in a global area of `config.json`.  You may optionally optionally change the command settings with a [**per-conversation**]
-  (https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations) 
+To activate spawn commands you must configure it in a global area of `config.json`.  You may optionally optionally change the command settings with a **[per-conversation](https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations)**
   setting, but all the commands *must* appear in the global section first.
 ```
     "spawn": {
@@ -36,7 +35,7 @@ which it is called:
 ## Tags and Invoking Commands
 
 All commands created with spawn are, by default, administrator-only commands.  Tags are supported,
-so you can allow some users, in some hangouts to execute commands, or you can, using the `user_command`
+so you can allow some users, in some hangouts to execute commands, or you can, using the [`commands_user`](https://github.com/hangoutsbot/hangoutsbot/wiki/Customising-Access-Control#commands_user)
 dictionary in `config.json` change the privilege of the command.
 
 Each command, when registered is tagged with `spawn-`_commandname_.  If one wanted all users of a conversation
