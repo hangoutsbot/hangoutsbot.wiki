@@ -1,5 +1,7 @@
 Tagging allows arbitrary string tokens, otherwise known as "tags", to be attached to users and conversations.
 
+'''<code>[ver>=3.0.0]</code>''' Supports [[Auto-Resolution of Conversation and User ID]] via <code>#conv</code>, <code>@user</code> and [[Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins|plugin-defined short-cuts]].
+
 Tags are used to...
 
 * [[Tags-List|Enable/disable special plugin behaviours]]
@@ -38,6 +40,7 @@ This section lists common tasks that can be performed with tag-related <code>/bo
 ** When <code>type</code> is <code>conv</code>, the id <code>here</code> expands to current <code>conv id</code>
 ** When <code>type</code> is <code>convuser</code>, the id <code>here</code> expands to current <code>conv id|*</code>
 ** Specifying "here" for any other <code>type</code> will raise a <code>TypeError</code>
+* '''<code>[ver>=3.0.0]</code>''' Supports [[Auto-Resolution of Conversation and User ID]] via <code>#conv</code>, <code>@user</code> and [[Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins|plugin-defined short-cuts]]
 * Usage examples:
 
 ```text
@@ -68,6 +71,7 @@ This section lists common tasks that can be performed with tag-related <code>/bo
 ** When <code>type</code> is <code>conv</code>, the id <code>here</code> expands to current <code>conv id</code>
 ** When <code>type</code> is <code>convuser</code>, the id <code>here</code> expands to current <code>conv id|*</code>
 ** Specifying "here" for any other <code>type</code> will raise a <code>TypeError</code>
+* '''<code>[ver>=3.0.0]</code>''' Supports [[Auto-Resolution of Conversation and User ID]] via <code>#conv</code>, <code>@user</code> and [[Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins|plugin-defined short-cuts]]
 * Usage examples:
 
 ```text
@@ -93,6 +97,7 @@ This section lists common tasks that can be performed with tag-related <code>/bo
 ** When <code>type</code> is <code>conv</code>, the id <code>here</code> expands to current <code>conv id</code>
 ** When <code>type</code> is <code>convuser</code>, the id <code>here</code> expands to current <code>conv id|*</code>
 ** Specifying "here" for any other <code>type</code> will raise a <code>TypeError</code>
+* '''<code>[ver>=3.0.0]</code>''' Supports [[Auto-Resolution of Conversation and User ID]] via <code>#conv</code>, <code>@user</code> and [[Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins|plugin-defined short-cuts]]
 
 === view applicable command tags ===
 
@@ -110,6 +115,7 @@ This section lists common tasks that can be performed with tag-related <code>/bo
 
 * Outputs all applicable tags for <code><user id></code> for specified <code><conv id></code> or globally - the extra  context of <code><conv id></code> is important, as a user may have an active '''per-conversation-user-override''',  which can override global tags
 * '''<code>[ver>=2.7.3]</code>''' Use the shortcut string "<code>here</code>" in place of <code><conv id></code> if you need the current conversation id
+* '''<code>[ver>=3.0.0]</code>''' Supports [[Auto-Resolution of Conversation and User ID]] via <code>#conv</code>, <code>@user</code> and [[Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins|plugin-defined short-cuts]]
 
 === user list with active tags ===
 
@@ -117,6 +123,7 @@ This section lists common tasks that can be performed with tag-related <code>/bo
 
 * Returns a list of all user ids and any active tags for <code><conv id></code>, filtered by <code><tag></code> if supplied -  if multiple <code><tag></code> parameters are supplied, then the user must have all matching <code><tag></code> items.
 * '''<code>[ver>=2.7.3]</code>''' Use the shortcut string "<code>here</code>" in place of <code><conv id></code> if you need the current conversation id
+* '''<code>[ver>=3.0.0]</code>''' Supports [[Auto-Resolution of Conversation and User ID]] via <code>#conv</code>, <code>@user</code> and [[Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins|plugin-defined short-cuts]]
 
 === view raw tags ===
 
