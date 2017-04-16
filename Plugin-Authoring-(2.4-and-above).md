@@ -97,22 +97,30 @@ def _got_a_message(bot, event, command):
 
 ##### Supported Events/Handlers
 
-* `message` - fires on a message received in chat (except for bot's own messages)
-  * default handler if `type` not specified
-  * handler prototype: `on_receive(bot, event, command)`
-* `rename` - fires on chat rename event
-  * handler prototype: `on_rename(bot, event, command)`
-* `membership` - fires when users join or leave the chat
-  * handler prototype: `on_membership(bot, event, command)`
-* `sending` - modification of bot messages prior to being sent
-  * handler prototype: `on_send(bot, broadcast_list, context)`
-  * `broadcast_list` is a tuple consisting of `(conversation_id, chat_segments)`
-  * LOW-LEVEL: The functionality provided by this handler is only used by complex plugins.
 * `allmessages` - fires on all messages (including bot's own)
   * handler prototype: `on_receive(bot, event, command)`
   * LOW-LEVEL: The functionality provided by this handler is only used by complex plugins.
   * WARNING: Misuse of this handler can result in an infinite message loop in the 
     scenario of a bot continuously responding to its own sent messages. 
+* `call` - fires on video/voice call starting or ending (including bot's own)
+  * handler prototype: `on_call(bot, event)`
+  * `event.from_bot` will be `True` if the bot fired this event
+  * **`[ver>=3.0.0]`** see `class HangoutEvent` in [hangups conversation_event.py](https://github.com/tdryer/hangups/blob/master/hangups/conversation_event.py)
+* **`[ver>=3.0.0]`** `history` - fires on a history toggle
+  * handler prototype: `on_receive(bot, event)`
+  * see `class OTREvent` in [hangups conversation_event.py](https://github.com/tdryer/hangups/blob/master/hangups/conversation_event.py)
+    * related protobuf: [Off The Record Status](https://github.com/tdryer/hangups/blob/master/docs/proto.rst#offtherecordstatus)
+* `message` - fires on a message received in chat (except for bot's own messages)
+  * default handler if `type` not specified
+  * handler prototype: `on_receive(bot, event, command)`
+* `membership` - fires when users join or leave the chat
+  * handler prototype: `on_membership(bot, event, command)`
+* `rename` - fires on chat rename event
+  * handler prototype: `on_rename(bot, event, command)`
+* `sending` - modification of bot messages prior to being sent
+  * handler prototype: `on_send(bot, broadcast_list, context)`
+  * `broadcast_list` is a tuple consisting of `(conversation_id, chat_segments)`
+  * LOW-LEVEL: The functionality provided by this handler is only used by complex plugins.
 * `typing` - fires on all typing notification (including bot's own)
   * handler prototype: `on_typing(bot, event, command)`
   * `event.from_bot` will be `True` if the bot fired this event
@@ -125,12 +133,6 @@ def _got_a_message(bot, event, command):
   * `event.conv_event` has a different data structure, see `watermark_notification` 
      in the [`state_update` reference]
       (hangups-state_update-dumps#watermark)
-* `call` - fires on video/voice call starting or ending (including bot's own)
-  * handler prototype: `on_call(bot, event, command)`
-  * `event.from_bot` will be `True` if the bot fired this event
-  * `event.conv_event` is similar to standard message events, with extra data in `hangout_event` 
-     as indicated in the [`state_update` reference]
-      (hangups-state_update-dumps#video-hangout)
 
 Handler `priority` determines the evaluation sequence of each handler per event. The recommended range
   is 1 to 100 - with 1 being highest priority (evaluated first) and 100 the lowest priority 
