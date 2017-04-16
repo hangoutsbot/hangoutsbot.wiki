@@ -289,6 +289,18 @@ This key is supported as a '''[[Configuration#conversations|per-conversation set
 
 This key is supported as a '''[[Configuration#conversations|per-conversation setting]]'''
 
+=== commands.preprocessor.trigger ===
+
+'''<code>[ver>=3.0.0]</code>''' [[Auto Resolution of Conversation and User ID]] - [[Auto-Resolution-of-Conversation-and-User-ID#global-auto-resolution-settings|Override base trigger word]]
+
+When unset, defaults to "resolve".
+
+=== commands.preprocessor.explicit ===
+
+'''<code>[ver>=3.0.0]</code>''' [[Auto Resolution of Conversation and User ID]] - [[Auto-Resolution-of-Conversation-and-User-ID#global-auto-resolution-settings|Enable/disable always-on command argument preprocessing]]
+
+When unset, defaults to implicit preprocessing (always-on).
+
 === commands.tags.deny-prefix ===
 
 '''<code>[ver>=2.7]</code>''' [[Access Control with Tags]] - [[Customising-Access-Control#commandstagsdeny-prefix|Configures prefix for "deny" tag]]
