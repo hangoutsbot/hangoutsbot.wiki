@@ -5,8 +5,9 @@ A reference to the `bot` object is provided to plugins, commands and handlers. T
 * [conversation and user metadata storage and retrieval with permanent memory](Permanent-Memory)
 * [bot memory retrieval and manipulation in `memory.json`](Accessing-and-Writing-memory.json)
 * [bot configuration retrieval and manipulation in `config.json`](Accessing-and-Writing-config.json)
-* [image uploads and related shared functionality via the `image` plugin](Image-Plugin)
 * [tagging users and conversations](Users-and-Conversations-Tagging)
+* **`[ver>=2.8.0]`** [image uploads and related shared functionality via the `image` plugin](Image-Plugin)
+* **`[ver>=3.0.0]`** [chatbridge framework for cross-chat message relays](Chatbridge-Framework)
 
 And this... (which doesn't fit anywhere else)
 
