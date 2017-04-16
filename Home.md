@@ -3,7 +3,7 @@ hangoutsbot devs will continue to support hangoutsbot until it is no longer tech
 
 ---
 
-#### What this wiki is for:
+** What this wiki is for: **
 * [Plugin List](https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-List)
 * [Developer Documentation](https://github.com/hangoutsbot/hangoutsbot/wiki/Authoring-Bot-Extensions)
 * [Configuration](https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration)
