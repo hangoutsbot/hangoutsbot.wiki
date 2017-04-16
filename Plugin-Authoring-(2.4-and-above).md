@@ -1,5 +1,7 @@
 # The "Modern" Plugin Patterns
 
+**Quick reference:** [Functions for Plugin and Bot Developers](Functions-for-Plugin-and-Bot-Developers)
+
 Bot framework 2.4 (and above) supports 2 kinds of 
   [plugin patterns](https://gist.github.com/endofline/03a6318aef18160c2420) -
   the *function-based* **modern** pattern, and *decorator-based* **modern-alternate** pattern.
