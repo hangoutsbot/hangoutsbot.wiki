@@ -1,6 +1,6 @@
-A reference to the `bot` object is provided to plugins, commands and handlers. The pages linked
-  provide documentation for all functionality associated with the object:
+Quick reference for functionality useful to bot developers.
 
+* [supported bot events and associated handlers](Plugin-Authoring-(2.4-and-above)#supported-eventshandlers)
 * [basic message sending](Message-Sending)
 * [conversation and user metadata storage and retrieval with permanent memory](Permanent-Memory)
 * [bot memory retrieval and manipulation in `memory.json`](Accessing-and-Writing-memory.json)
