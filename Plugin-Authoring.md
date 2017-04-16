@@ -2,6 +2,8 @@ Plugins are self-contained packages that add additional commands and/or processe
 
 A [full list of plugins](https://github.com/nylonee/hangupsbot/wiki/Plugin-List) is available. 
 
+**Quick reference:** [Functions for Plugin and Bot Developers](Functions-for-Plugin-and-Bot-Developers)
+
 The implementation of plugins vary by bot version. 
 To find your bot version, use `/bot version` then check the links below:
 
