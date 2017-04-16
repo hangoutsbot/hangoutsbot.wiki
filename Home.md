@@ -1,5 +1,9 @@
-#### Note About Hangout API Depreciation
-Google recently announced depreciation of Hangouts API. This does not affect hangoutsbot in any way. What they are deprecating is the video hangouts interactions (games, overlays).
+---
+
+**developers' statement on whatever hangouts news out there:**
+hangoutsbot devs will continue to support hangoutsbot until it is no longer technically feasible (or free ;P) to do so, regardless of what Google decides to do with hangouts - 2017-04-16
+
+---
 
 #### What this wiki is for:
 * [Plugin List](https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-List)
