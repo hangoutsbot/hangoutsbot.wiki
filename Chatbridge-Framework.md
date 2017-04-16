@@ -41,8 +41,11 @@ class BridgeInstance(WebFramework):
 
     def load_configuration(self, configkey):
         """
-        [OPTIONAL] loads ENTIRE configuration of the bridge plugin into self.configuration
-        note: if not overridden, simply loads contents of config.json["<configkey>"]
+        [OPTIONAL] loads ENTIRE configuration of the 
+          bridge plugin into self.configuration
+
+        note: if not overridden, simply loads contents 
+          of config.json["<configkey>"]
         """
  
     def applicable_configuration(self, conv_id):
@@ -66,15 +69,15 @@ class BridgeInstance(WebFramework):
         * where to relay the message externally
         * how to relay the message externally (via additional config parameters)
  
-        calls self._send_to_external_chat(config, event) if internal event requires relay
+        called before self._send_to_external_chat(config, event)
         """
 
     def _send_to_external_chat(self, config, event):
         """
         [MANDATORY] sends message to external chat
 
-        by this point, self.applicable_configuration would have filtered 
-          only internal events that require relay 
+        by this point, self.applicable_configuration would have
+          filtered only internal events that require relay 
         """
 
         conv_id = config["trigger"]
@@ -104,7 +107,8 @@ chatbridge = BridgeInstance(hangupsbot, "<key name in config.json>")
         # raw message - no special formatting
         original_message,
 
-        # external event context dictionary - extra context for message formatting
+        # external event context dictionary
+        #  provides extra context for message formatting
         {  
             "config": config, # any special processing parameters
             "source_user": user, # external username
@@ -112,7 +116,8 @@ chatbridge = BridgeInstance(hangupsbot, "<key name in config.json>")
             "source_title": chat_title # external chat title
         }),
 
-        # [OPTIONAL] image id acquired from successful image upload via image plugin
+        # [OPTIONAL] image id acquired from 
+        #   successful image upload via image plugin
         image_id = None
 ```
 
