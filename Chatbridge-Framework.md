@@ -117,9 +117,9 @@ chatbridge = BridgeInstance(hangupsbot, "<key name in config.json>")
         #  provides extra context for message formatting
         {  
             "config": config, # any special processing parameters
-            "source_user": user, # external username
-            "source_uid": msg['from']['id'], # external uid for user
-            "source_title": chat_title # external chat title
+            "source_user": "<external_user_name>"
+            "source_uid": "<external_user_id>"
+            "source_title": "<external chat title>"
         },
 
         # [OPTIONAL] image id acquired from 
