@@ -1,5 +1,3 @@
----
-
 **developers' statement on whatever hangouts news out there:**
 hangoutsbot devs will continue to support hangoutsbot until it is no longer technically feasible (or free ;P) to do so, regardless of what Google decides to do with hangouts - 2017-04-16
 
