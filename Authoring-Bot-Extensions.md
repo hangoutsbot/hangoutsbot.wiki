@@ -11,8 +11,17 @@ The bot supports three kinds of "extensions": spawns, plugins and sinks:
   * **Developer Article:** [Plugin Authoring for 2.4 and above](Plugin-Authoring-(2.4-and-above))
     * **Developer Article:** [Migrating older plugins for 2.4 and above](Migrating-Pre-2.4-Plugins)
   * Some simple plugins can be used as code references:
-    * **chance** plugin: [adding simple commands and custom triggers](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/chance.py): `/bot diceroll`, `/bot coinflip`, `/me rolls dice`, `/me flips a coin`
-    * **easteregg** plugin: [adding commands with parameters](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/easteregg.py): `/bot easteregg <parameters ...>`
+    * **chance** plugin: [adding simple commands and custom triggers](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/chance.py):
+      ```
+      /bot diceroll
+      /bot coinflip
+      /me rolls dice
+      /me flips a coin
+      ```
+    * **easteregg** plugin: [adding commands with variable amounts of parameters](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/easteregg.py):
+      ```
+      /bot easteregg <param1> <param2> ...
+      ```
     * **_example_memory.py** plugin: [reading and writing user and conversation memory](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/_example_memory.py)
     * **_example_printrenames** plugin: [watching group chat renames](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/_example_printrenames.py)
     * **_example_watchmembers** plugin: [monitoring users joining and leaving chat](https://github.com/hangoutsbot/hangoutsbot/blob/staging/hangupsbot/plugins/_example_watchmembers.py)
