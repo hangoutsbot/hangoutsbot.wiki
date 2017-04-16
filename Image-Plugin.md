@@ -25,6 +25,8 @@ The `image` plugin will attempt to call the `imagemagick` conversion library at 
 
 # shared functionality for plugin developers
 
+**Important:** Use [`bot.call_shared`](https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-Authoring-(2.4-and-above)#sharing-plugin-functionality) to access these functions when the `image` plugin is loaded.
+
 ## validate image links
 
 `image_validate_link( <string probable_image_link> )`
