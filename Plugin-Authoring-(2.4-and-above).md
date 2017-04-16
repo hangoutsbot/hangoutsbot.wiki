@@ -9,21 +9,17 @@ The **modern-alternate** pattern is fully compatible with command and handler co
 
 ## Developer Guide: Modern Pattern
 
-There is a [separate article on porting/converting pre-2.4 plugins]
-  (Migrating-Pre-2.4-Plugins).
+There is a [separate article on porting/converting pre-2.4 plugins](Migrating-Pre-2.4-Plugins).
 
 This section addresses things you can do in a *modern* pattern plugin:
 
 1. Perform initialisation tasks during plugin startup
 2. Register admin and non-admin commands (i.e. `/bot command`)
-3. **[ ver >= 2.7 ]** Optionally register [access control tags]
-   (https://github.com/hangoutsbot/hangoutsbot/wiki/Access-Control-with-Tags)
-   for commands
+3. **[ ver >= 2.7 ]** Optionally register [access control tags](https://github.com/hangoutsbot/hangoutsbot/wiki/Access-Control-with-Tags) for commands
 4. Register handlers to respond to external user actions and bot events
 5. Share plugin functionality with other plugins
 
-Items 1, 2 and 4 are demonstrated in the [example plugin pattern]
-  (https://gist.github.com/endofline/03a6318aef18160c2420#file-example_modern-py)
+Items 1, 2 and 4 are demonstrated in the [example plugin pattern](https://gist.github.com/endofline/03a6318aef18160c2420#file-example_modern-py)
 
 Items 3 and 5 are considered advanced functionality and are rarely used in most plugins.
 
@@ -176,8 +172,7 @@ If the shared object is callable (is a function, class, or similar), `call_share
 
 ## Developer Guide: Modern-Alternate Pattern
 
-This pattern is derived from the way commands and handlers are implemented in the [original hangupsbot]
-  (https://github.com/xmikos/hangupsbot).
+This pattern is derived from the way commands and handlers are implemented in the [original hangupsbot](https://github.com/xmikos/hangupsbot).
 
 Note: Although possible, it is not recommended to mix the two plugin patterns together in a single plugin.
 
@@ -240,8 +235,7 @@ Registers a function to handle an `event`:
 * *hangups.ChatMessageEvent*
 * *hangups.RenameEvent*
 * *hangups.MembershipChangeEvent*
-* any string-based `type` supported by [`plugins.register_handler`]
-  (https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-Authoring-(2.4-and-above)#supported-eventshandlers)
+* any string-based `type` supported by [`plugins.register_handler`](https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-Authoring-(2.4-and-above)#supported-eventshandlers)
 
 The handler function must be of the form `function(bot, event)` - the 2-parameter signature differs from
   the 3-parameter signature of functions registered by `plugins.register_handler`.
