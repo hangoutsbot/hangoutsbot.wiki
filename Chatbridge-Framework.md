@@ -1,6 +1,6 @@
 **Feature Availability:** **Framework 3.0** and higher
 
-The **Chatbridge Framework** is an upgrade of the existing webbridge framework, which implements a consistent message relay model across all "chatbridge-aware" i.e. cross-platform chat relay (bridge) plugins that are based on the framework. The introduction of the framework was intended to resolve several issues arising from having multiple relay plugins interacting with each other. General features of chatbridge-aware plugins:
+The **Chatbridge Framework** is an upgrade of the existing webbridge framework, and implements a consistent message relay model across all "chatbridge-aware" plugins i.e. cross-platform chat relay (bridge) plugins that are based on the framework. The introduction of this framework is intended to address several interaction issues arising from having multiple relay plugins. General features of chatbridge-aware plugins:
 
 * individual plugins do not have to be cognisant of each other to inter-operate
 * "super-group" hangouts conversations will no longer be necessary e.g instead of `slack <> ho1`, `telegram <> ho1`, `ho2 <> ho1`; it is now possibly to implement with arbitrary pairings: `slack <> ho1`, `ho1 <> ho2`, `ho2 <> telegram`
