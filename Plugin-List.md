@@ -12,7 +12,7 @@ These are user-centric plugins.
   bot will automatically reply to some keyword it sees in chats
 * **botaliases**:
   allows custom aliases for bot (e.g. `/bot`, `!bot`, `!xyz`, etc)
-* [**botaddnotify**](https://github.com/hangoutsbot/hangoutsbot/wiki/botaddnotify-plugin): 
+* [**botaddnotify**](https://github.com/hangoutsbot/hangoutsbot/wiki/Botaddnotify-Plugin): 
   if the bot added to a HO conversation the bot sends a message to the bot admins in 1:1 message.
 * [**botalive**](https://github.com/hangoutsbot/hangoutsbot/wiki/Botalive-Plugin): 
   advances the bot's last read status (watermark) every 15 minutes for global admins
@@ -45,7 +45,7 @@ These are user-centric plugins.
 * **humor_hangoutcalls**:
   detects video/voice calls and displays an amusing message after the call ends -
   also useful as working example for video/voice call handling
-* [**image**](https://github.com/hangoutsbot/hangoutsbot/wiki/image-plugin):
+* [**image**](https://github.com/hangoutsbot/hangoutsbot/wiki/Image-Plugin):
   implements shared image validation and upload functions for other plugins -
   should be loaded when other plugins that rely on images are used, and/or you're developing image-based plugins
 * **image_links**:
@@ -100,7 +100,7 @@ These are user-centric plugins.
   * [**syncrooms_autotranslate**](https://github.com/hangoutsbot/hangoutsbot/wiki/Syncouts-Plugin#automatic-translation-in-syncout-rooms): 
     automatic translation of chats between conversation groups -
     **currently broken, may be removed**
-* [**telesync**](https://github.com/hangoutsbot/hangoutsbot/wiki/telesync-Plugin):
+* [**telesync**](https://github.com/hangoutsbot/hangoutsbot/wiki/Telesync-Plugin):
   full-fledged message synchronisation/relay for hangouts and telegram chats
 * [**twitter**](https://github.com/hangoutsbot/hangoutsbot/wiki/twitter-Plugin):
   *missing documentation*
