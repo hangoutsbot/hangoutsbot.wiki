@@ -30,7 +30,7 @@ A chatbridge-aware plugin must import and extend the [`WebFramework`](https://gi
 
 The following pattern is the bare minimum for a functional chatbridge that relays messages between Hangouts and a third-party chat platform.
 
-```
+```python
 from webbridge import WebFramework
 
 class BridgeInstance(WebFramework):
@@ -41,6 +41,8 @@ class BridgeInstance(WebFramework):
 
     def load_configuration(self, configkey):
         """
+        used by broadcast-repeat handlers
+
         [OPTIONAL] loads ENTIRE configuration of the 
           bridge plugin into self.configuration
 
@@ -50,6 +52,8 @@ class BridgeInstance(WebFramework):
  
     def applicable_configuration(self, conv_id):
         """
+        used by broadcast-repeat handlers
+
         [MANDATORY] on an internal message event with conv_id
           that needs to be relayed, return:
 
@@ -74,6 +78,8 @@ class BridgeInstance(WebFramework):
 
     def _send_to_external_chat(self, config, event):
         """
+        part of external message sender
+
         [MANDATORY] sends message to external chat
 
         by this point, self.applicable_configuration would have
@@ -99,7 +105,7 @@ class BridgeInstance(WebFramework):
           
 chatbridge = BridgeInstance(hangupsbot, "<key name in config.json>")
 
-<External Message Listener> receives a message on the external chat platform, should call:
+<external message handler> receives a message, should call:
 
     yield from chatbridge._send_to_internal_chat(
         <target hangouts conv_id>,
@@ -114,11 +120,11 @@ chatbridge = BridgeInstance(hangupsbot, "<key name in config.json>")
             "source_user": user, # external username
             "source_uid": msg['from']['id'], # external uid for user
             "source_title": chat_title # external chat title
-        }),
+        },
 
         # [OPTIONAL] image id acquired from 
         #   successful image upload via image plugin
-        image_id = None
+        image_id = None )
 ```
 
 ### Advanced Implementation
@@ -127,7 +133,7 @@ chatbridge = BridgeInstance(hangupsbot, "<key name in config.json>")
 
 Some plugin developers may want to implement hangouts profile linking, which effectively links a hangouts user with an external account on a different chat platform. Third-party chat users with linked accounts can run bot commands with the same user privileges as their linked hangouts account across the relay.
 
-```
+```python
 def map_external_uid_with_hangups_user(self, source_uid, external_context):
     """
     given an external UID (source_uid) for a third-party chat
@@ -152,7 +158,7 @@ Links to images that have been uploaded in a hangouts may be available during th
 
 Note: This additional code should be part of your bridge instance:
 
-```
+```python
 def _send_deferred_media(self, media_link, extra_param_1, extra_param_2, ... ):
     """
     media_link will contain the public hangouts URL of the uploaded image file
