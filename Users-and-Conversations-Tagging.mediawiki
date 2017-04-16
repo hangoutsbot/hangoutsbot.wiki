@@ -146,15 +146,15 @@ A user can be tagged via a '''<code>user</code>''' or '''<code>convuser</code>''
 |-
 ! rowspan="2" | convuser
 | <pre>GROUP|<chatid></pre>
-| rowspan="2" | single user in any <code>GROUP</code> or <code>ONE_2_ONE</code> conversation
+| rowspan="2" | single user in any <code>GROUP</code> or <code>ONE_TO_ONE</code> conversation
 |-
-| <pre>ONE_2_ONE|<chatid></pre>
+| <pre>ONE_TO_ONE|<chatid></pre>
 |-
 ! rowspan="2" | convuser
 | <pre>GROUP|*</pre>
-| rowspan="2" | all users in any <code>GROUP</code> or <code>ONE_2_ONE</code> conversation
+| rowspan="2" | all users in any <code>GROUP</code> or <code>ONE_TO_ONE</code> conversation
 |-
-| <pre>ONE_2_ONE|*</pre>
+| <pre>ONE_TO_ONE|*</pre>
 |-
 ! user
 | <pre><chatid></pre>
@@ -185,7 +185,7 @@ User 200
 Given the following /bot commands:
 /bot tagset user * TAG-BASE
 /bot tagset user 100 TAG-A
-/bot convuser ONE_2_ONE|* TAG-B
+/bot convuser ONE_TO_ONE|* TAG-B
 /bot convuser CCC|* TAG-C
 
 Therefore, in conversation:
