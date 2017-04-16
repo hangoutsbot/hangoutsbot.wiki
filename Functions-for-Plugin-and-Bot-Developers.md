@@ -8,6 +8,8 @@ A reference to the `bot` object is provided to plugins, commands and handlers. T
 * [tagging users and conversations](Users-and-Conversations-Tagging)
 * **`[ver>=2.8.0]`** [image uploads and related shared functionality via the `image` plugin](Image-Plugin)
 * **`[ver>=3.0.0]`** [chatbridge framework for cross-chat message relays](Chatbridge-Framework)
+* **`[ver>=3.0.0]`** [extending the commands argument preprocessor](Auto-Resolution-of-Conversation-and-User-ID#customising-auto-resolution-via-plugins)
+* **`[ver>=3.0.0]`** [using the commands argument preprocessor in your own plugins](Auto-Resolution-of-Conversation-and-User-ID#using-the-argument-preprocessor-in-your-own-plugins)
 
 And this... (which doesn't fit anywhere else)
 
