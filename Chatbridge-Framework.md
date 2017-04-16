@@ -1,5 +1,11 @@
 **Feature Availability:** **Framework 3.0** and higher
 
+---
+
+This feature of the hangoutsbot is a **Work-In-Progress**. Although its inclusion and use implies stability, it is still under development, and may break in (hopefully) small ways from time-to-time. Please use the [Issue Tracker](https://github.com/hangoutsbot/hangoutsbot/issues) to report any issues with the framework or related chatbridge-aware plugins. We also welcome tested and documented extensions to the framework via pull requests.
+
+---
+
 The **Chatbridge Framework** is an upgrade of the existing webbridge framework, and implements a consistent message relay model across all "chatbridge-aware" plugins i.e. cross-platform chat relay (bridge) plugins that are based on the framework. The introduction of this framework is intended to address several interaction issues arising from having multiple relay plugins. General features of chatbridge-aware plugins:
 
 * individual plugins do not have to be cognisant of each other to inter-operate
