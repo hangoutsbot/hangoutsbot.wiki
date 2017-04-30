@@ -2,6 +2,10 @@
 
 You use specially-formatted command arguments `#<conversation_title>` and `@<nickname_or_username>` to search and map a single valid conversation/user. "Symbolic shorthand"  is intended as convenience/utility feature that makes administration of conversations and users easier.
 
+Implicit resolution is disabled on some first-party plugins where it does not make sense and/or complicates standard usage. Affected plugins are **`subscribe`**, **`mentions`**. You must explicitly enable resolution by adding the `+resolve` (or whatever `+<trigger word>` is configured) parameter directly after the command e.g. `/bot subscribe +resolve #helloworld`.
+
+## basic usage
+
 ```
 #here
 ```
