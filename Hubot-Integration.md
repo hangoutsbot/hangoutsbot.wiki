@@ -1,6 +1,7 @@
-Requires plugin: **webbridge_hubot**
+Requires plugin: **`[ver=2.x.x]`** **webbridge_hubot** / **`[ver>=3.0.0]`** **hubot**
 
-**Hubot integration is experimental! So expect things to break**
+* plugin has been experimental for a long time - expect things to break!
+* support is limited, as hubot integration does not seem to be a popular topic
 
 # Requirements
 
