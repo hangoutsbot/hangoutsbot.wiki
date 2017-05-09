@@ -45,10 +45,14 @@ Moved to [Plugin Control Commands](Plugin-Control-Commands#display-plugin-info)
 
 ## getting bot version
 
+**`[ver>=3.0.0]`** `version [<modulename1> <modulename2> ...]`
+
 `version`
 
 * This command is usually available to all users
 * Bot replies with the version number of the framework
+* **`[ver>=3.0.0]`** Extra version information for known problematic modules will be output - this list will change over time, depending on [current issues](https://github.com/hangoutsbot/hangoutsbot/issues)
+  * Admins can optionally specify a space-separated list of modules e.g. `/bot version telepot appdirs` to retrieve the `__version__` attribute of the specified module(s), if it exists. 
 
 # CONVID Commands
 
