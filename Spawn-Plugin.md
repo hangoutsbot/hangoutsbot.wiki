@@ -39,8 +39,7 @@ so you can allow some users, in some hangouts to execute commands, or you can, u
 dictionary in `config.json` change the privilege of the command.
 
 Each command, when registered is tagged with `spawn-`_commandname_.  If one wanted all users of a conversation
-to be able to run the `fortune` command, one could simply go to that conversation and type: `/bot 
-issue the command `/bot tagset convuser here:spawn-fortune` which would enable anyone to issue `/bot fortune` in that hangout.
+to be able to run the `fortune` command, one could simply go to that conversation and type: `/bot tagset convuser here:spawn-fortune` which would enable anyone to issue `/bot fortune` in that hangout.
 
 ## Security notes:
 
