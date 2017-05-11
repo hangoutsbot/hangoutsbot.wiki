@@ -11,7 +11,7 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
 
 ## Basic
 
-* **`[ver=2.x.x]`** `config.json`:
+**`[ver=2.x.x]`** `config.json`:
 
   ```json
   "telesync" : {
@@ -26,7 +26,8 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
   }
   ```
 
-* **`[ver>=3.0.0]`** `config.json`:
+**`[ver>=3.0.0]`** `config.json`:
+
   ```json
   "telesync" : {
     "api_key": "PUT_YOUR_TELEGRAM_API_KEY_HERE",
@@ -49,7 +50,7 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
   ```
   Add or remove more than one admins by editing `config.json` manually or using the `/addadmin` and `/removeadmin`
   commands in a private message with the bot on the telegram side (preferably in a private chat). 
-* Disable privacy mode for Telegram Bot, otherwise messages cannot be read from telegram groups, making syncs 
+* **Disable privacy mode for Telegram Bot**, otherwise messages cannot be read from telegram groups, making syncs 
   useless - for more information, please see the [Telegram Bot Guide](https://core.telegram.org/bots)
 
 ## Syncing Photos and Stickers
