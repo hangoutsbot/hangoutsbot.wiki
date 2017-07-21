@@ -38,7 +38,8 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
     "sync_join_messages": true,
     "sync_reply_to": true,
     "prefer_fullname": false,
-    "convert-with-gifscom": true
+    "convert-with-gifscom": true,
+    "be_quiet": true
   }
   ```
 * Set `"api_key"` to Telegram Bot API key- please see the [Telegram Bot Guide](https://core.telegram.org/bots) to 
