@@ -39,7 +39,7 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
     "sync_reply_to": true,
     "prefer_fullname": false,
     "convert-with-gifscom": true,
-    "be_quiet": true
+    "be_quiet": false
   }
   ```
 * Set `"api_key"` to Telegram Bot API key- please see the [Telegram Bot Guide](https://core.telegram.org/bots) to 
@@ -53,6 +53,7 @@ chat can be synced with another hangouts chat. You can have as many syncs as you
   commands in a private message with the bot on the telegram side (preferably in a private chat). 
 * **Disable privacy mode for Telegram Bot**, otherwise messages cannot be read from telegram groups, making syncs 
   useless - for more information, please see the [Telegram Bot Guide](https://core.telegram.org/bots)
+* Set "be_quiet" to "true" if you don't want the bot respond to unknown commands when a user gives a unknown "/" command in TG.
 
 ## Syncing Photos and Stickers
 
