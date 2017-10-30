@@ -3,7 +3,7 @@ Requires Plugin: **spawn**
 This plugin allows users to execute UNIX programs on the bot machine.  The output of the programs
 will be redirected either back to the conversation (stdout), or directly to the user (stderr).
 
-To activate spawn commands you must configure it in a global area of `config.json`.  You may optionally optionally change the command settings with a **[per-conversation](https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations)**
+To activate spawn commands you must configure it in a global area of `config.json`.  You may optionally change the command settings with a **[per-conversation](https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations)**
   setting, but all the commands *must* appear in the global section first.
 ```
     "spawn": {
