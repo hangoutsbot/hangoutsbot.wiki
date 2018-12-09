@@ -1,4 +1,62 @@
-# SlackRTM (Real Time Messaging API) sync plugin
+# SlackRTM plugin
+
+An alternative to the Slack plugin, which connects to the Real-Time Messaging (RTM) events API.
+
+## Upgrading from the previous SlackRTM plugin
+
+This plugin (`plugins._chatbridge.chatbridge_slackrtm`) replaces an older one with a similar feature set (`plugins.slackrtm`).  Notable changes in the new version:
+
+* chatbridge-aware -- plays nicely with other chatbridge plugins (syncrooms, telesync etc.)
+* improved message format -- presents images as Slack attachments, handles action messages
+* internal rewrite -- overall reduced bloat in the code, consistency with other bridge plugins
+
+The config format has changed -- on first load of this plugin, any existing config for the legacy SlackRTM plugin will be migrated to the new format.  Syncs are now stored in config rather than memory.
+
+## Config
+
+If you haven't done so already, you'll need to [add a bot user](https://my.slack.com/apps/manage/custom-integrations) to your Slack team and collect its token.
+
+The minimum config required to get started:
+
+```json
+{
+  "slackrtm": {
+    "<team-name>": {
+      "token": "<token>",
+      "admins": ["<user-id>", ...]
+    }
+  }
+}
+```
+
+Add this to your config.json, and include `_chatbridge.chatbridge_slackrtm` in your `plugins` list.  Once loaded, this will start an RTM connection for each named team.
+
+The team name need not match the actual name in Slack, but should not be treated as secret -- it will be required for both users and admins to use certain commands.
+
+## Commands
+
+### Syncing
+
+You can pair a hangout with a Slack channel, allowing messages and images to be synced in both directions.
+
+* in the hangout to be synced: **/bot slack_sync _team-name_ _channel_**
+* in a one-to-one with the Hangouts bot user: **/bot slack_sync _team-name_ _channel_ to _hangout_**
+* in a direct message to the Slack bot user: **sync _channel_ to _hangout_**
+
+There is also an analogous **unsync** command, e.g. **slack_unsync _team-name_ _channel_ from _hangout_**.
+
+### Identities
+
+Any user in Slack may link their profile with a Hangouts identity, thus allowing them to run bot commands and trigger mentions from within Slack.
+
+Identities must be confirmed from both Slack and Hangouts.
+
+* in a one-to-one with the Hangouts bot user: **/bot slack_identify as _team-name_ _slack-user_**
+* in a direct message to the Slack bot user: **identify as _hangouts-user_**
+
+# Legacy SlackRTM plugin
+
+The remainder of this page refers to the `slackrtm` plugin from version 2.x.  Consider switching to `_chatbridge.chatbridge_slackrtm` for better platform support.
 
 ## Features
 
