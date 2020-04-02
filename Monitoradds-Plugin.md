@@ -5,16 +5,14 @@ This plugin allows the bot to watch user adds in conversations and send message 
   any unauthorized adds.  
 
 To activate admin alerts you must set the following `config.json` key either globally or
-  as a [**per-conversation**]
-  (https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations) 
+  as a <a href="https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations"><b>Per Conversation</b></a> 
   setting:
 ```
 "notify_on_unauthorized_add": true
 ```
 
 To activate bot monitoring you must set the following `config.json` key either globally or 
-  as a [**per-conversation**]
-  (https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations) 
+  as a <a href="https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration#conversations"><b>Per Conversation</b></a>  
   setting:
 ```
 "watch_new_adds": true
